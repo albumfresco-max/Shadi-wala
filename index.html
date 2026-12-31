@@ -88,7 +88,7 @@ body:has(#door:not(.open)) .logo{animation:none;opacity:0}
 <section id="save"><h2>Scratch to reveal the date</h2><p>Rub all three gold coins with your finger</p>
 <div class="coins"><div class="coin"><span>1<br><small>st</small></span><canvas></canvas></div><div class="coin"><span>JAN</span><canvas></canvas></div><div class="coin"><span>2027</span><canvas></canvas></div></div>
 <button class="link" id="all">Show the date without scratching</button>
-<div class="after" aria-live="polite"><p class="s foil">Friday, 1st January 2027</p><p>2:00 PM to 10:00 PM</p>
+<div class="after" aria-live="polite"><p class="s foil">Friday, 1st January 2027</p><p>6:00 PM to 10:00 PM</p>
 <div class="count"><div><b id="d">0</b>Days</div><div><b id="h">0</b>Hours</div><div><b id="m">0</b>Mins</div><div><b id="s">0</b>Secs</div></div><p id="live"></p></div></section>
 <section id="giftsec"><h2>A Very Special Announcement</h2>
 <button id="gift" aria-label="Open the gift"><span class="lid"><b></b></span><span class="box"></span></button>
@@ -97,7 +97,7 @@ body:has(#door:not(.open)) .logo{animation:none;opacity:0}
 <section><h2>What we do</h2><ul><li>Wedding Events</li><li>Event Management</li><li>Event Decoration</li><li>Premium Furniture Rentals</li><li>And More</li></ul></section>
 <section><h2>Venue</h2><p>1st Floor, In Front of Haldiram,<br>Sadar Anjuman Complex, Nagpur</p>
 <a class="btn f" target="_blank" rel="noopener" href="https://maps.app.goo.gl/XYrMzpbjfUfQEuCBA?g_st=aw">Open in Google Maps</a>
-<a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Shadi+Wala+Grand+Opening&dates=20270101T083000Z/20270101T163000Z&location=Sadar+Anjuman+Complex,+Nagpur">Add to Google Calendar</a>
+<a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Shadi+Wala+Grand+Opening&dates=20270101T123000Z/20270101T163000Z&location=Sadar+Anjuman+Complex,+Nagpur">Add to Google Calendar</a>
 <a class="btn f" target="_blank" rel="noopener" href="https://wa.me/919604455409?text=Assalamu%20Alaikum%2C%20I%20received%20the%20Shadi%20Wala%20Grand%20Opening%20invitation.">Message us on WhatsApp</a></section>
 <section><p><em>Your presence will make our celebration more special and memorable.</em></p><p class="s foil">Dream it… We Decorate it…</p><p class="cz">TAJ EVENTS AND DECOR</p></section>
 </div></main>
@@ -115,7 +115,7 @@ cs.forEach(c=>{c.width=c.height=96;const x=c.getContext('2d'),f=x.createLinearGr
 const rub=e=>{if(!c.hasPointerCapture(e.pointerId))return;const b=c.getBoundingClientRect();x.beginPath();x.arc((e.clientX-b.left)*96/b.width,(e.clientY-b.top)*96/b.height,14,0,7);x.fill();const p=x.getImageData(0,0,96,96).data;let n=0;for(let i=3;i<p.length;i+=16)if(!p[i])n++;if(n>p.length/16*.45)done(c)};
 c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);rub(e)};c.onpointermove=rub});
 all.onclick=()=>cs.forEach(done);
-const start=new Date('2027-01-01T14:00:00+05:30'),end=new Date('2027-01-01T22:00:00+05:30');
+const start=new Date('2027-01-01T18:00:00+05:30'),end=new Date('2027-01-01T22:00:00+05:30');
 function tick(){const n=Date.now(),t=Math.max(0,start-n)/1000;d.textContent=t/86400|0;h.textContent=t/3600%24|0;m.textContent=t/60%60|0;s.textContent=t%60|0;live.textContent=n>end?'Thank you for celebrating with us.':n>=start?'We are open now. Please join us.':''}
 tick();setInterval(tick,1000);
 
